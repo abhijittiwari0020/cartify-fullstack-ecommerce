@@ -43,7 +43,7 @@ export const Navbar = () => {
         <div onClick={() => navigate("/")} className="flex items-center gap-2 cursor-pointer group">
           <img src={logo} className="w-10 h-10 group-hover:rotate-12 transition-transform duration-300" alt="logo" />
           <span className="text-2xl font-bold bg-gradient-to-r from-red-500 to-pink-500 bg-clip-text text-transparent">
-            NexusCart
+            Cartify
           </span>
         </div>
 

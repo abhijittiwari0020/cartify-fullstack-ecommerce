@@ -63,7 +63,7 @@ const LoginSignup = () => {
         <div className="p-8 flex flex-col gap-5">
           <div className="text-center">
             <h1 className="text-3xl font-black text-gray-900">{logtype === "Login" ? "Welcome Back" : "Create Account"}</h1>
-            <p className="text-gray-500 mt-1">{logtype === "Login" ? "Sign in to continue shopping" : "Join NexusCart today"}</p>
+            <p className="text-gray-500 mt-1">{logtype === "Login" ? "Sign in to continue shopping" : "Join Cartify today"}</p>
           </div>
 
           {/* Toggle */}

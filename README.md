@@ -22,9 +22,9 @@
 
 ---
 
-## ⚡ What is NexusCart?
+## ⚡ What is Cartify?
 
-NexusCart is a modern, animated full-stack e-commerce app. Browse products by category, manage your cart in real-time, and checkout — all with smooth animations and a clean UI.
+Cartify is a modern, animated full-stack e-commerce app. Browse products by category, manage your cart in real-time, and checkout — all with smooth animations and a clean UI.
 
 ---
 
@@ -143,7 +143,7 @@ stateDiagram-v2
 ## 📁 Project Structure
 
 ```
-Nexus-Commerce/
+Cartify/
 │
 ├── 🎨 frontend/
 │   ├── src/
@@ -191,15 +191,15 @@ flowchart LR
 
 ```bash
 # 1. Clone
-git clone https://github.com/achalcipher/Nexus-Commerce.git
+git clone https://github.com/abhijittiwari0020/Cartify.git
 
 # 2. Backend
-cd Nexus-Commerce/backend
+cd Cartify/backend
 npm install
 npm start          # → running on :4000
 
 # 3. Frontend (new terminal)
-cd Nexus-Commerce/frontend
+cd Cartify/frontend
 npm install
 npm start          # → opens on :3000
 ```
